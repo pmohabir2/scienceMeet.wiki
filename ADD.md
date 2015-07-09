@@ -9,9 +9,9 @@ Science Meet - App Design Document
     *"Science Meet" could be an application one uses everyday, if they are in need for an idea, or joining a Start Up. 
 
 ## Experience
-    *A user on "Science Meet" gains a lot from using this application. For example, the user gains a chance to meet new people, people who are very much interested in their ideas and thoughts. This can develop future friendships and partnerships. The application MVP will have nothing special. Meaning no animations or special effects. We are trying to bring people together to help develop awesome things, by doing this we are trying to convey simplicity as we do it. Not too much content on the application means easy use of the application.  
+    *A user on "Science Meet" gains a lot from using this application. For example, the user gains a chance to meet new people, people who are very much interested in their ideas and thoughts. This can develop future friendships and partnerships. The application MVP will have nothing special. Meaning no animations or special effects. We are trying to bring people together to help develop awesome things, by doing this we are trying to convey simplicity as we do it. Not too much content on the application means easy use of the application. 
 
-## Technical 
+## Technical Specs
     * External Services
         * External Services may include Facebook API's and SDK's. Also Parse SDK. 
     * Screens
@@ -38,7 +38,7 @@ Science Meet - App Design Document
             *Polish
    * week 6: 
             *Ship application 
+
             *pitch on demo day
 
         
-
